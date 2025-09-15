@@ -1,0 +1,797 @@
+
+/* Анімація для заголовка */
+.client-item h3,
+.client-item p {
+    opacity: 0;
+    animation: fadeInUp 1s ease forwards;
+}
+
+/* Затримка для плавності */
+.client-item:nth-child(1) h3,
+.client-item:nth-child(1) p {
+    animation-delay: 0.3s;
+}
+.client-item:nth-child(2) h3,
+.client-item:nth-child(2) p {
+    animation-delay: 0.6s;
+}
+.client-item:nth-child(3) h3,
+.client-item:nth-child(3) p {
+    animation-delay: 0.9s;
+}
+
+/* Анімації для появи контенту */
+@keyframes fadeInUp {
+    0% {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeIn {
+    0% {
+        opacity: 0;
+    }
+    100% {
+        opacity: 1;
+    }
+}
+
+@keyframes scaleIn {
+    0% {
+        transform: scale(0.8);
+        opacity: 0;
+    }
+    100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+.client-item h3,
+.client-item p {
+    opacity: 0;
+    animation: fadeInUp 1s ease forwards;
+}
+
+.client-item:nth-child(1) h3,
+.client-item:nth-child(1) p {
+    animation-delay: 0.3s;
+}
+.client-item:nth-child(2) h3,
+.client-item:nth-child(2) p {
+    animation-delay: 0.6s;
+}
+.client-item:nth-child(3) h3,
+.client-item:nth-child(3) p {
+    animation-delay: 0.9s;
+}
+
+.client-item a {
+    animation: scaleIn 0.8s ease forwards;
+    animation-delay: 0.2s;
+    opacity: 0;
+}
+
+.client-item .client-content {
+    animation: fadeIn 1.2s ease forwards;
+    opacity: 0;
+    animation-delay: 0.1s;
+}
+
+/* Сюди вставляється весь інший CSS з твоєї структури */
+
+/* Обнуляємо зовнішні та внутрішні відступи */
+* {
+    margin: 0;
+    padding: 0px;
+}
+
+/* Основні стилі для body */
+body {
+    font-family: 'Roboto', Arial, Helvetica, sans-serif;
+    font-size: 50px;
+    line-height: 20px;
+    background: #ffffff;
+    overflow: visible;
+}
+/* Обнуляємо зовнішні та внутрішні відступи */
+* {
+    margin: 0;
+    padding: 0px;
+}
+
+/* Основні стилі для body */
+body {
+    font-family: 'Roboto', Arial, Helvetica, sans-serif; /* Основний шрифт */
+    font-size: 50px; /* Дуже великий розмір шрифту */
+    line-height: 20px; /* Міжрядковий інтервал */
+    background: #ffffff; /* Білий фон */
+    overflow: visible; /* Вміст може виходити за межі */
+}
+
+/* Стилі для контейнера з класом body */
+div.body {
+    height: 100%; /* Повна висота */
+    width: 100%; /* Повна ширина */
+}
+
+/* Клас для очищення float-елементів */
+.clear {
+    clear: both;
+    display: block;
+    font-size: 0;
+    height: 0;
+    width: 100%;
+}
+
+/* Універсальні налаштування для обчислення розмірів */
+*, *:after, *:before {
+    box-sizing: border-box; /* Включає padding та border у загальні розміри */
+}
+
+/* Стилі для посилань */
+a {
+    color: #f3392f; /* Червоний колір */
+    text-decoration: none; /* Без підкреслення */
+}
+
+a:hover, a:focus {
+    color: #01090C; /* Колір при наведенні або фокусі */
+}
+
+a img {
+    border: none; /* Забираємо рамку у зображення в посиланнях */
+}
+
+/* Кнопка типу "закрити" або "видалити" */
+a.remove {
+    display: block;
+    height: 18px;
+    width: 18px;
+    margin: 10px;
+    background: #01090C; /* Чорне тло */
+    border-radius: 100px; /* Кругла форма */
+    border: 1px solid; /* Обводка */
+}
+
+/* Розміри заголовків */
+h1 { font-size: 22px; }
+h2 { font-size: 20px; }
+h3 { font-size: 18px; }
+h4 { font-size: 16px; }
+h5 { font-size: 14px; }
+h6 { font-size: 13px; }
+
+/* Стилі для тексту з класом .lead */
+.lead {
+    font-family: 'Raleway', Arial, sans-serif !important;
+    font-size: 18px;
+    margin: 15px 0;
+}
+
+/* Медіа-елементи не перевищують ширину батьківського блоку */
+audio, video, iframe, embed, object {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Стилі для інпутів і текстових полів */
+input, textarea {
+    color: #8F8F8F !important;
+    outline: none; /* При фокусі не показувати рамку */
+}
+
+/* Вирівнювання */
+.left { float: left; }
+.center { margin: 0 auto; display: block; }
+.right { float: right; }
+
+/* Закріплена шапка */
+body .fixed {
+    position: fixed;
+    width: 100%;
+    background: rgba(18, 18, 18, 0.7); /* Напівпрозорий чорний фон */
+    z-index: 999; /* Поверх інших елементів */
+}
+
+/* Секція заголовка */
+.header-section {
+    position: absolute;
+    top: 0;
+    width: 100%;
+    background: transparent;
+}
+
+/* Логотип */
+.navbar-brand {
+    height: auto;
+}
+
+/* Кнопка відкриття меню */
+button.navbar-toggle {
+    margin-top: 25px;
+}
+
+/* Список навігації */
+.navbar-nav {
+    margin-left: 85px;
+    margin-top: 18px;
+    display: block;
+}
+
+/* Стилі пунктів меню */
+.navbar-nav > li > a {
+    color: #fff !important;
+    font-size: 16px;
+    font-family: 'ProximaNova-Extrabld';
+}
+
+/* Колір при наведенні */
+.navbar-nav > li > a:hover {
+    color: #ce097c !important;
+}
+
+/* Іконка кошика */
+i.fa.fa-shopping-cart {
+    color: #e42a97;
+    margin-right: 10px;
+}
+
+/* Секція з фоном (наприклад, слайдер) */
+.cover-section {
+    background: url(../image/slider.png) no-repeat;
+    background-size: cover;
+    text-align: center;
+    padding: 300px 0;
+    margin-bottom: 5px;
+}
+
+/* Текст заголовку слайдера */
+.slider-item > h2 {
+    font-size: 35px;
+    font-weight: 800;
+    text-transform: uppercase;
+    font-family: 'ProximaNova-Extrabld';
+    color: #fff;
+}
+
+/* Опис під заголовком слайдера */
+.slider-item > p {
+    font-family: 'ProximaNovaA-Regular';
+    font-size: 20px;
+    color: #fff;
+}
+
+
+/* 2 СТОРІНКАAAAAAAAAAAAAAAAAAAAAAAAAA
+
+
+
+Purilfy section
+ /* ===== Purify Section ===== */
+/* Основний блок секції з фоном і білим текстом */
+.purilfy-section {
+    color: #fff; /* колір тексту білий */
+    background: #cb5d9e; /* рожевий фон */
+    text-align: center; /* вирівнювання всього тексту по центру */
+    padding: 105px 0; /* відступи зверху і знизу */
+}
+
+
+/* Заголовок всередині блоку */
+.purifliy-item > h3 {
+    margin: 0 0 15px; /* нижній відступ 15px */
+    color: #fff; /* білий текст */
+    font-weight: 700; /* жирний шрифт */
+    font-family: 'ProximaNovaA-Bold'; /* шрифт */
+    font-size: 26px; /* розмір */
+}
+
+/* Параграф (текст під заголовком) */
+.purifliy-item > p {
+    font-family: 'ProximaNovaA-Regular'; /* звичайний шрифт */
+    font-size: 15px; /* розмір тексту */
+    line-height: 24px; /* міжрядковий інтервал */
+}
+
+/* ===== Offer Section ===== */
+/* Секція з фоном (зображенням), центруванням та кнопкою */
+.offer-section {
+    padding: 150px 0; /* відступи зверху і знизу */
+    text-align: center; /* центрування тексту */
+    background: url(../image/bg1.jpg) no-repeat center center; /* фонове зображення */
+    background-size: cover; /* масштабування на весь блок */
+}
+
+/* Заголовок секції */
+.offer-section h2 {
+    margin-bottom: 10px;
+    color: #fff;
+    font-weight: 700;
+    font-family: 'ProximaNovaA-Regular';
+    font-size: 26px;
+}
+
+/* Підзаголовок */
+.offer-section h4 {
+    font-size: 35px;
+    color: #fff;
+    font-family: 'ProximaNovaA-Regular';
+    margin: 0;
+}
+
+/* Кнопка */
+.offer-section a 
+{
+    background: #f77cce; /* колір кнопки */
+    color: #ffffff; /* текст на кнопці */
+    font-size: 16px;
+    text-transform: uppercase; /* всі букви великі */
+    FONT font-weight: 200;
+    font-family: 'ProximaNovaA-Semibold';
+    padding: 20px 40px; /* внутрішні відступи */
+    display: inline-block;
+{}
+    margin-bottom:20px;
+    border-radius: 5px; /* закруглені кути */
+    transition: background 0.5s; /* плавна зміна при наведенні */
+}
+
+.offer-section a:hover {
+    background: #C8197F; /* темніший колір при наведенні */
+}
+
+/* ===== Benefit Section ===== */
+/* Основна обгортка секції з блоками переваг */
+.benefit-section {
+    display: flex;
+    justify-content: center; /* центрує по горизонталі */
+    align-items: center; /* центрує по вертикалі */
+    background-color: #ffffff; /* світлий фон */
+    text-align: center;
+    padding: 12px;
+}
+
+/* Обгортка для групи benefit-блоків */
+.benefit-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 150px; /* відступ між блоками */
+
+    max-width: 100px; /* ширина контейнера */
+    margin: 0 auto;
+}
+
+/* Один блок переваги */
+.benefit-item {
+    flex: 0 1 300px; /* ширина блоку */
+    border: 1px solid #e2e2e2;
+    border-radius: 10px;
+    padding: 20px;
+    background: #fff;
+    transition: background 0.3s ease; /* ефект при наведенні */
+}
+
+/* Заголовок усередині блоку */
+.benefit-item h3 {
+    font-family: 'ProximaNovaA-Regular';
+    font-size: 25px;
+    font-weight: 200;
+    text-transform: uppercase;
+    font-family: 'ProximaNova-Extrabld';
+    color: #000000;
+    margin-bottom: 10px;
+}
+
+/* Зображення */
+.benefit-item img {
+    border-radius: 50%; /* кругле зображення */
+    width: 200px;
+    height: 200px;
+    object-fit: cover; /* обрізає фото по центру */
+    margin-bottom: 15px;
+}
+
+/* Підзаголовок */
+.benefit-item h2 {
+    color: #000000; /* білий текст (але видно тільки при hover) */
+    font-family:'ProximaNovaA-Bold';
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+/* Текст опису */
+.benefit-item p {
+    font-family:'ProximaNovaA-Regular';
+    font-size: 15px;
+    color: #000000; /* сірий колір */
+}
+
+/* Ефект при наведенні на весь блок */
+.benefit-item:hover {
+    background: #e42a97;
+}
+
+/* Зміна кольорів елементів при hover */
+.benefit-item:hover h2,
+.benefit-item:hover p {
+    color: #fff;
+}
+
+/*
+CLIENT SECTION
+ */
+ .client-section {
+    text-align: center;
+    display: block;
+    background: #fbf8fb;
+    padding-top: 82px
+}
+.client-section .section-title{
+    color: #e53099;
+    font-weight: 700;
+    font-size: 34px;
+    font-family:'ProximaNovaA-Bold';
+    margin: 0;
+    padding: 0;
+}
+
+.client-section .title-cap {
+    font-size: 16px;
+    color: #474747;
+    font-family:'ProximaNovaA-Regular';
+    font-weight: 400;
+    display: block;
+    margin-bottom: 30px;
+}
+
+i.fa.fa-quote-left {
+    display: block;
+    color: #e53099;
+    margin-bottom: 15px;
+}
+
+.client-item{
+    display: block;
+}
+
+.client-item .client-content {
+    background: #fff;
+    padding: 20px;
+    padding-bottom: 60px;
+    box-shadow: 0 1px 10px 1px #E8E8E8;
+}
+
+.client-item{
+    display: block;
+}
+
+.client-item .client-content {
+    background: #fff;
+    padding: 20px;
+    padding-bottom: 60px;
+}
+
+.client-item p {
+    font-size: 14px;
+    color: #474747;
+    font-family:'ProximaNovaA-Regular';
+    font-weight: 400;
+}
+
+.client-item > img {
+}
+
+.client-item > h3 {
+    color: #e42a97;
+    font-weight: 600;
+    font-family:'ProximaNovaA-Semibold';
+    font-size: 16px;
+    position: relative;
+    top: -40px;
+
+}
+.client-item a {
+    height: 80px;
+    width: 80px;
+    overflow: hidden;
+    border-radius: 50%;
+    display: block;
+    position: relative;
+    margin: 0 auto;
+    top: -40px;
+}
+/*3 СТОOOOOOOOOOOOOOOОРІНКА**/
+
+.blog-section {
+    background: #fff; /* Білий фон секції */
+    display: block; /* Блочний елемент */
+    text-align: center; /* Центрування тексту */
+    padding: 80px 0; /* Відступи зверху і знизу по 80px */
+}
+
+.blog-section .title-section {
+    color: #e53099; /* Рожевий колір тексту */
+    font-weight: 700; /* Жирний шрифт */
+    font-size: 34px; /* Розмір шрифту */
+    font-family: 'ProximaNovaA-Bold'; /* Специфічний шрифт */
+    margin: 0; /* Без зовнішніх відступів */
+    padding: 0; /* Без внутрішніх відступів */
+}
+
+.blog-section .title-cap {
+    font-size: 16px; /* Розмір шрифту */
+    color: #474747; /* Темно-сірий колір тексту */
+    font-family: 'ProximaNovaA-Regular'; /* Інший стиль шрифту */
+    font-weight: 400; /* Стандартна товщина шрифту */
+    display: block; /* Блочний елемент */
+    margin-bottom: 30px; /* Відступ знизу */
+}
+
+.blog-thumb {
+    /* Контейнер для мініатюри — поки що без стилів */
+}
+
+.blog-thumb a {
+    width: 100px; /* Ширина кола */
+    height: 100px; /* Висота кола */
+    border-radius: 50%; /* Кругла форма */
+    overflow: hidden; /* Приховати все, що виходить за межі */
+    display: block; /* Блочний елемент */
+}
+
+.blog-thumb > img {
+    /* Стилі для зображення — не вказані */
+}
+
+.blog-content {
+    text-align: left; /* Вирівнювання тексту по лівому краю */
+}
+
+.blog-content > h3 {
+    margin: 0; /* Без зовнішніх відступів */
+    padding: 0; /* Без внутрішніх відступів */
+    font-size: 18px; /* Розмір заголовку */
+    font-weight: 700; /* Жирний текст */
+    color: #e53099; /* Рожевий колір */
+    font-family: 'ProximaNovaA-Bold';
+}
+
+.client-item a {
+    height: 80px;
+    width: 80px;
+    overflow: hidden;
+    border-radius: 100%;
+    display: flex; /* Використовуємо flex для центрування */
+    justify-content: center; /* Горизонтальне центрування */
+    align-items: center; /* Вертикальне центрування */
+    position: relative;
+    margin: 0 auto;
+    top: -40px;
+}
+/* == TABLE SECTION == */
+.table-section {
+    background: url(../image/table-bg.png) no-repeat; /* встановлює фонове зображення */
+    background-size: cover; /* зображення покриває весь блок */
+    text-align: center; /* вирівнює текст по центру */
+    padding: 80px 0 105px; /* верхній та нижній внутрішній відступи */
+}
+
+.table-section .section-title {
+    color: #fff; /* білий колір тексту */
+    font-weight: 700; /* жирний шрифт */
+    font-size: 34px; /* розмір шрифту */
+    font-family: 'ProximaNovaA-Bold'; /* власний шрифт */
+    margin: 0; /* без зовнішніх відступів */
+}
+
+.table-section .section-cap {
+    font-size: 16px; /* середній розмір */
+    color: #fff; /* білий текст */
+    font-family: 'ProximaNovaA-Regular'; /* стандартний шрифт */
+    font-weight: 400; /* нормальна товщина */
+    display: block; /* блочний елемент */
+    margin-bottom: 30px; /* відступ знизу */
+}
+
+.table-content {
+    padding: 0 50px; /* горизонтальні внутрішні відступи */
+    margin: 40px 0; /* вертикальні зовнішні відступи */
+}
+
+.table-item {
+    background: #fff; /* білий фон */
+    border-radius: 5px; /* округлення */
+    padding: 30px 0 10px; /* внутрішні відступи зверху і знизу */
+}
+
+.table-item > h2 {
+    font-size: 50px; /* великий заголовок */
+    font-weight: 600; /* напівжирний */
+    color: #303030; /* темний текст */
+    font-family: 'ProximaNovaA-Semibold';
+    margin: 0;
+}
+
+.table-item > h2 > sup {
+    color: #303030; /* такий самий як заголовок */
+    font-family: 'ProximaNovaA-Regular';
+    font-weight: 400;
+}
+
+.table-item > h3 {
+    font-size: 20px;
+    font-weight: 700;
+    color: #303030;
+    font-family: 'ProximaNovaA-Bold';
+    text-transform: uppercase; /* великі літери */
+    margin: 0;
+}
+
+.table-item > a {
+    color: #fff; /* колір тексту кнопки */
+    font-weight: 600; /* жирний текст */
+    border-radius: 20px; /* закруглені краї */
+    padding: 10px 30px; /* внутрішній відступ кнопки */
+    font-size: 17px;
+    position: relative; /* відносне позиціонування */
+    top: 18px; /* піднята позиція */
+}
+
+.table-item > ul > li {
+    font-size: 16px;
+    line-height: 30px; /* міжрядковий інтервал */
+    color: #5e5e5e; /* сірий текст */
+    font-family: 'ProximaNovaA-Regular';
+    list-style: none; /* без маркерів списку */
+}
+
+/* Варіації кольорів для планів */
+.sliver > h3 { color: #45c9eb; }
+.sliver > a { background: #45c9eb; }
+
+.gold > h3 { color: #e53099; }
+.gold > a { background: #e53099; }
+
+.platinum > h3 { color: #ffae00; }
+.platinum > a { background: #ffae00; }
+
+/* == HEADER SECTION == */
+.header-section {
+    position: absolute;
+    top: 0;
+    width: 100%;
+    background: transparent; /* прозорий фон */
+}
+
+.navbar-brand {
+    height: auto;
+    padding: 0;
+}
+
+button.navbar-toggle {
+    margin-top: 25px;
+}
+
+.navbar-nav {
+    margin-left: 80px;
+    margin-top: 16px;
+    display: block;
+}
+
+.navbar-nav > li > a {
+    color: #fff !important;
+    font-size: 14px;
+    font-family: 'ProximaNovaA-Semibold';
+}
+
+.navbar-nav > li > a:hover {
+    color: #e42a97 !important; /* рожевий при наведенні */
+}
+
+i.fa.fa-shopping-cart {
+    color: #e42a97; /* іконка кошика */
+    margin-right: 10px;
+}
+
+/* == COVER SECTION == */
+.cover-section {
+    background: url(../image/slider.png) no-repeat;
+    background-size: cover;
+    text-align: center;
+    padding: 150px 0;
+}
+
+.slider-item > h2 {
+    font-size: 24px;
+    font-weight: 800;
+    text-transform: uppercase;
+    font-family: 'ProximaNova-Extrabld';
+    color: #fff;
+    margin: 0;
+}
+
+.slider-item > p {
+    font-size: 14px;
+    font-weight: 400;
+    font-family: 'ProximaNovaA-Regular';
+    color: #fff;
+    margin: 0;
+}
+
+/* == PURILFY SECTION == */
+.purilfy-section {
+    background: #cb5d9e; /* рожевий фон */
+    text-align: center;
+    color: #fff;
+    padding: 105px 0;
+}
+
+.purifliy-item > h3 {
+    font-size: 26px;
+    font-weight: 700;
+    font-family: 'ProximaNovaA-Bold';
+    color: #fff;
+    margin: 0 0 15px 0;
+}
+
+.purifliy-item > p {
+    font-size: 15px;
+    line-height: 24px;
+    font-family: 'ProximaNovaA-Regular';
+}
+
+/* == RESPONSIVE == */
+@media (max-width: 1200px) {
+    .navbar-nav {
+        margin-left: 30px;
+    }
+    .navbar-nav > li > a {
+        font-size: 12px;
+    }
+}
+
+@media (max-width: 992px), (max-width: 768px) {
+    .navbar-header {
+        width: 100%;
+        text-align: center;
+    }
+    .navbar-brand {
+        margin: 0 auto;
+        float: none;
+        display: inline-block;
+    }
+    .news-item,
+    .blog-content {
+        text-align: center;
+        margin: 20px 0 40px;
+    }
+    .table-content {
+        margin: 40px 0;
+        padding: 0 50px;
+    }
+    .social-media {
+        margin-top: 24px;
+        width: 100%;
+        text-align: center;
+    }
+    .social-media > li {
+        display: inline-block;
+        margin: 5px;
+        list-style: none;
+        float: none;
+    }
+    a.scroll {
+        margin: 10px auto;
+        float: none;
+    }
+    .blog-thumb a {
+        margin: 0 auto;
+    }
+}
